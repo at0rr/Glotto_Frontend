@@ -1,0 +1,57 @@
+.grid-page {
+  padding: 20px;
+  padding-bottom: 90px; /* Отступ снизу, чтобы нижнее меню не перекрывало карточки */
+  background: #E5E5E5;
+  height: 100vh; /* Фиксируем высоту под размер экрана */
+  overflow-y: auto; /* Включаем вертикальную прокрутку */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.grid-page h2 {
+  color: #93358D;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  border-radius: 10px;
+  border: 2px solid #9FC9EA;
+  margin-bottom: 20px;
+  background: #FFF;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  width: 100%; /* Сетка тоже должна быть на всю ширину */
+}
+
+/* Стили для заглушки, когда ничего не найдено */
+.no-results {
+  text-align: center;
+  margin-top: 50px;
+  color: #666;
+}
+
+.no-results h4 {
+  color: #93358D;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.no-results p {
+  font-size: 14px;
+}
+
+/* Переопределяем стили календаря, чтобы он был поверх всего */
+.react-datepicker-wrapper {
+    width: 100%;
+}
+.react-datepicker__input-container input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #9FC9EA;
+}
